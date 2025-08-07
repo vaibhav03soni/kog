@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Kognos</title>
+	    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- navbar start -->
+   <section class="navbar">
+        <div class="container">
+            <div class="logo">Kognos</div>
+
+            <!-- Hamburger Icon for mobile -->
+            <div class="hamburger" onclick="toggleDrawer()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-links">
+                <a href="#hero-section">Home</a>
+                <a href="#partners-section">About</a>
+                <a href="#services-section">Services</a>
+                <a href="#therapy-section">Therapist</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="nav-actions">
+                <div class="action">
+                    <i class="fas fa-headphones-alt"></i>
+                    <span>Book A Request</span>
+                </div>
+                <div class="action">
+                    <i class="fas fa-envelope"></i>
+                    <span>Message</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div class="drawer" id="drawer">
+            <a href="#hero-section">Home</a>
+
+            <a href="#partners-section">About</a>
+            <a href="#services-section">Services</a>
+            <a href="#therapy-section">Therapist</a>
+            <a href="#contact-section">Get in Touch</a>
+            <a href="#contact-form">Message</a>
+        </div>
+    </section>
+<!-- navbar end -->
+ <!-- hero-section start -->
+    <section id="hero-section">
+        <div class="hero-content">
+            <div class="text-area">
+                <h1>Welcome to <span>Kognos</span></h1>
+                <p class="description">Your Mental Wellness Community</p>
+                <p class="quote">Your trusted space for mental wellness and personal growth.<br> Here, you're never alone—we listen, support, and uplift.<br> Connect with a compassionate community that cares.<br> Together, let’s build a healthier, stronger mind.<br>
+
+                </p>
+
+                <div class="button-group">
+                    <button class="cta-button" onclick="openPopup()">Join Now</button>
+                    <button class="learn-more-btn">Learn More</button>
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- Registration Popup -->
+        <div id="registration-popup" class="popup hidden">
+            <div class="popup-content">
+                <span class="close-btn" onclick="closePopup()">&times;</span>
+                <h2>Register to Join Kognos</h2>
+                <form class="popup-form">
+                    <input type="text" placeholder="Full Name" required />
+                    <input type="email" placeholder="Email Address" required />
+                    <input type="password" placeholder="Password" required />
+                      <input type="password" placeholder=" Confirm Password" required />
+                    <button type="submit">Register</button><br>
+                    <button style="background-color: rgb(203, 222, 234);">login</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- hero-section end -->
+    <div class="thought-card white">
+  <div class="card-content">
+    <h3>Thought of the Day</h3>
+    <p>
+      “Mental health doesn’t define you. It’s simply a part of your journey—like passing through a storm. You may feel the rain, but it never becomes you.”
+    </p>
+  </div>
+</div>
+<!-- thought en -->
+
+    <!-- Therpist-section start -->
+    <section id="therapy-section">
+  <div class="therapy-content">
+    <div class="text-content">
+      <h2>
+        <span class="highlight">We Help You</span> Prioritize Your
+        <span class="highlight">Mental Health</span>
+      </h2>
+      <p>
+        Kognos connects you with thousands of licensed mental health professionals, offering a wide range of therapy and wellness services. Use our smart filters to easily find the right therapist who understands your unique needs, goals, and preferences.
+      </p>
+
+      <button class="cta-btn" onclick="toggleSearch()">Find a Therapist</button>
+
+      <div id="advanced-search" class="hidden">
+        <h3>Find Exactly What You Are Looking For</h3>
+
+<<<<<<< HEAD
+       
+=======
+>>>>>>> 102e6fe02b8545a21157e583af62fc6985a45095
+
+        <label>
+          Type of Therapist:
+          <select id="search-type">
+            <option value="">-- Select Therapist Type --</option>
+            <option>Psychologist</option>
+            <option>Psychiatrist</option>
+            <option>Psychotherapist</option>
+            <option>Counselor</option>
+            <option>Marriage and Family Therapist (MFT)</option>
+            <option>Clinical Social Worker</option>
+            <option>Cognitive Behavioral Therapist (CBT)</option>
+            <option>Dialectical Behavior Therapist (DBT)</option>
+            <option>Psychoanalyst</option>
+            <option>Art Therapist</option>
+            <option>Music Therapist</option>
+            <option>Drama Therapist</option>
+            <option>Trauma Therapist</option>
+            <option>Addiction Counselor</option>
+            <option>Behavioral Therapist</option>
+            <option>Grief Counselor</option>
+            <option>School Counselor</option>
+            <option>Child Psychologist</option>
+            <option>Play Therapist</option>
+            <option>Neuropsychologist</option>
+            <option>Forensic Psychologist</option>
+            <option>Holistic Therapist</option>
+            <option>Spiritual Counselor</option>
+            <option>Hypnotherapist</option>
+            <option>Mental Health Nurse</option>
+            <option>Rehabilitation Counselor</option>
+            <option>Crisis Counselor</option>
+            <option>Others</option>
+          </select>
+        </label>
+
+        <label>
+          How far from your locality:
+          <select id="search-distance">
+            <option value="">-- Select Distance --</option>
+            <option>0-5 KMs</option>
+            <option>5 - 10 KMs</option>
+            <option>10 - 15 KMs</option>
+            <option>15 - 20 KMs</option>
+            <option>20 - 25 KMs</option>
+            <option>> 25 KMs</option>
+          </select>
+        </label>
+
+        <label>
+          Search by City or Zip Code:
+          <input id="search-location" type="text" placeholder="Enter City or Zip Code" />
+        </label>
+
+        <button class="search-btn" onclick="searchTherapists()">Search Therapist</button>
+
+        <!-- Search Results -->
+        <div id="search-results" style="margin-top: 20px;"></div>
+      </div>
+    </div>
+
+    <div class="image-wrapper">
+      <div class="circle-frame">
+        <img
+          src="https://tse2.mm.bing.net/th/id/OIP.0HyJSOyEHqu-L1yWIliSCQHaEK?pid=Api&P=0&h=180"
+          alt="Therapy Session"
+        />
+        <div class="abstract-shapes"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Therpist-section end -->
+<!-- <!-- services  START -->
+<section id="services-section">
+  <div class="section-header">
+    <h2>Our Services</h2>
+    <p>Explore personalized mental wellness solutions tailored to support your emotional and psychological well-being.</p>
+  </div>
+
+  <div class="vertical-card-list">
+
+    <!-- Card 1 -->
+    <div class="service-card purple">
+      <div class="card-image-section">
+        <img
+          src="https://thumbs.dreamstime.com/b/talking-cute-robot-artificial-intelligence-concept-chatbot-idea-272381718.jpg"
+          alt="AI Chatbot for Emotional Support"
+          class="card-image"
+        />
+      </div>
+      <div class="card-text-section">
+        <h3>AI Chatbot for Emotional Support</h3>
+        <p>
+          A 24/7 AI-powered chatbot offering compassionate conversations and interactive prompts to help users manage anxiety, stress, and emotional challenges.
+        </p>
+        <button class="card-btn">Learn More</button>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="service-card white">
+      <div class="card-image-section">
+        <img
+          src="https://images.squarespace-cdn.com/content/v1/6010d2c16360d66d1e3982fa/4b6cae45-84ac-488c-8eac-12cbda25dc8a/Heading.jpg"
+          alt="Personalized Wellness Routine"
+          class="card-image"
+        />
+      </div>
+      <div class="card-text-section">
+        <h3>Personalized Wellness Routine</h3>
+        <p>
+          A smart, adaptive system that creates your mental wellness plan—customized based on your mood, goals, schedule, and stress levels.
+        </p>
+        <button class="card-btn">Learn More</button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+ <!--    <div class="service-card white">
+      <div class="card-image-section">
+        <img
+          src="https://calltherapy.com/wp-content/uploads/2020/08/DA-Logo-02banner.png"
+          alt="Human Therapy Booking"
+          class="card-image"
+        />
+      </div>
+      <div class="card-text-section">
+        <h3>Human Therapy Booking Platform</h3>
+        <p>
+          Seamlessly book therapy sessions with certified professionals through video, audio, or text. Match based on your needs, language, and preferences.
+        </p>
+        <button class="card-btn">Request Session</button>
+      </div>
+    </div>
+
+  </div> -->
+</section>
+
+
+<!-- Service  end -->
+<!-- testominer start -->
+<section class="testimonial-section">
+        <div class="testimonial-left">
+            <p class="subheading">TESTIMONIALS</p>
+            <h2>What Our Clients<br>Are Saying</h2>
+            <p class="description">
+                Positive experiences from users who have benefited from therapy or wellness programs.
+            </p>
+            <div class="slider-controls">
+                <button class="slide-btn prev">&larr;</button>
+                <button class="slide-btn next">&rarr;</button>
+            </div>
+        </div>
+
+        <div class="testimonial-slider">
+            <div class="testimonial-track">
+                <div class="testimonial-card purple">
+                    <p>
+                        "Kognos mental wellness made it so easy to find the right therapist for me. The sessions have truly transformed my mindset, and I feel more in control of my emotions than ever before."
+                    </p>
+                    <span>— Anna R., 32</span>
+                </div>
+                <div class="testimonial-card gray">
+                    <p>
+                        "I was struggling with stress and anxiety, but the mindfulness program at Kognos has helped me regain balance. I finally feel like I'm prioritizing my well-being."
+                    </p>
+                    <span>— Mark S., 41</span>
+                </div>
+                <div class="testimonial-card blue">
+                    <p>
+                        "Through Kognos, I discovered tools and techniques that made therapy approachable and effective."
+                    </p>
+                    <span>— Priya M., 27</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- testominal end -->
+    <!-- patanar start -->
+    <!-- Partners Section -->
+<section id="partners-section" class="partners-section">
+  <div class="partners-wrapper">
+    <p class="partners-tag">Our Partners</p>
+
+    <!-- Logo carousel -->
+    <div class="logos-marquee" aria-label="Partner logos carousel">
+      <ul class="logos-track">
+        <!-- One full set -->
+        <li class="logo-item"><img src="wealthsimple1.png" alt="Wealthsimple logo" loading="lazy" /></li>
+        <li class="logo-item"><img src="notions.png"       alt="Notion logo"       loading="lazy" /></li>
+        <li class="logo-item"><img src="mediums.png"       alt="Medium logo"       loading="lazy" /></li>
+        <li class="logo-item"><img src="braze.jpg"         alt="Braze logo"        loading="lazy" /></li>
+        <li class="logo-item"><img src="sons.png"          alt="Sonos logo"        loading="lazy" /></li>
+
+        <!-- Duplicate set for seamless loop -->
+        <li class="logo-item"><img src="wealthsimple1.png" alt="Wealthsimple logo" loading="lazy" /></li>
+        <li class="logo-item"><img src="notions.png"       alt="Notion logo"       loading="lazy" /></li>
+        <li class="logo-item"><img src="mediums.png"       alt="Medium logo"       loading="lazy" /></li>
+        <li class="logo-item"><img src="braze.jpg"         alt="Braze logo"        loading="lazy" /></li>
+        <li class="logo-item"><img src="sons.png"          alt="Sonos logo"        loading="lazy" /></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- patener end -->
+
+ <!-- Resources Section Start -->
+    <section id="resources-section">
+        <div class="resources-container">
+            <div class="resources-header">
+                <p class="resources-tag">Discover & Learn</p>
+                <h2 class="resources-title">Resources for <br><span>Your Well-being</span></h2>
+                <p class="resources-subtitle">
+                    Explore expert insights, self-care guides,<br /> and tools to support your mental health.
+                </p>
+            </div>
+
+            <div class="resources-cards">
+                <div class="resource-card">
+                    <h3>Articles & Guides</h3>
+                    <p>Practical tips on stress management, mindfulness, and emotional resilience.</p>
+                    <a href="#" class="explore-btn">Explore</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Meditation & Relaxation</h3>
+                    <p>Audio sessions for guided relaxation and mindfulness practices.</p>
+                    <a href="#" class="explore-btn">Explore</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Webinars & Workshops</h3>
+                    <p>Live and recorded sessions with licensed mental health professionals.</p>
+                    <a href="#" class="explore-btn">Explore</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Resources Section End -->
+
+<!-- Resources Section End -->
+<!-- commit start -->
+<!-- Community Section Start -->
+    <section class="community-section">
+        <div class="community-container">
+            <div class="community-text">
+                <p class="community-tag">COMMUNITY</p>
+                <h2>You're Not Alone<br>on This Journey</h2>
+                <p class="community-description">
+                    Connect with others, share experiences,<br> and find encouragement in a safe,<br> supportive space.
+                </p>
+                <button class="community-btn">Join The Community</button>
+            </div>
+            <div class="community-image">
+                <img src="istok.jpg" alt="Community Support Illustration" />
+            </div>
+        </div>
+    </section>
+    <!-- community section end -->
+    <!-- faq-section  start -->
+     <section class="faq-section">
+        <div class="faq-text">
+            <p class="small-heading">NEED HELP?</p>
+            <h2>Frequently<br>Asked Questions</h2>
+            <p class="description">
+                Find answers to common questions about our services, therapy, and mental well-being.
+            </p>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        How do I book a therapy session?
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        You can book a therapy session by selecting a therapist on our platform and choosing a suitable time slot.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Are online sessions available?
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        Yes, we offer both online and in-person sessions depending on your preference and availability.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        What’s the difference between therapy and coaching?
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        Therapy focuses on mental health and emotional healing, while coaching helps you set and achieve personal goals.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Do I need a subscription to access services?
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        No, you can book individual sessions without a subscription. Subscription plans offer discounts and flexibility.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Can I switch therapists if I don’t feel the right connection?
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        Absolutely. We understand the importance of the right match and make it easy for you to switch therapists anytime.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Is my information and session history kept confidential?
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        Yes, your privacy is our priority. All session records are securely stored and kept confidential.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-image">
+            <img src="fre.jpg" alt="FAQ Illustration" />
+        </div>
+    </section>
+    <!--  faq-section end -->
+    <!-- contact start -->
+     <!-- contact start -->
+    <section id="contact-section">
+        <div class="contact-header">
+            <small>Get In Touch</small>
+            <h2>We’re Here to Support You</h2>
+            <p>Whether you have questions, need help getting started, or want to learn more — reach out anytime.</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-details">
+                <h3>Contact Details:</h3>
+                <p><strong>Email:</strong> <a href="kognos.com">kognos.com</a></p>
+                <p><strong>Phone:</strong> —</p>
+                <p><strong>Address:</strong> —</p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+
+                <p class="response-time">We typically respond within 12 hours.</p>
+            </div>
+
+            <form id="contact-form" class="contact-form" onsubmit="handleSubmit(event)">
+                <h3>Send Us a Message</h3>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="Email">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" required placeholder="Message"></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+    <!-- contact end -->
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">Kognos</div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Therapists</a></li>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#">Terms Of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© [2025] Soni. All Rights Reserved.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+    <script>
+          function toggleDrawer() {
+       const drawer = document.getElementById("drawer");
+       drawer.classList.toggle("open");
+   }
+
+
+
+function openPopup() {
+    document.getElementById("registration-popup").classList.remove("hidden");
+}
+function closePopup() {
+    document.getElementById("registration-popup").classList.add("hidden");
+}
+
+
+
+ function toggleSearch() {
+    const searchDiv = document.getElementById("advanced-search");
+    searchDiv.classList.toggle("hidden");
+  }
+
+  function searchTherapists() {
+    const name = document.getElementById("search-name").value;
+    const type = document.getElementById("search-type").value;
+    const distance = document.getElementById("search-distance").value;
+    const location = document.getElementById("search-location").value;
+
+    const resultsContainer = document.getElementById("search-results");
+
+    
+    resultsContainer.innerHTML = `
+      <div class="result-row"> <strong>Dr. Priya Mehta</strong> - ${type || "Psychologist"}, ${distance || "Within 10 KMs"}, ${location}</div>
+      <div class="result-row"> <strong>Mr. Arjun Das</strong> - ${type || "Counselor"}, ${distance || "Within 10 KMs"}, ${location}</div>
+    `;
+  }
+
+   const track = document.querySelector(".testimonial-track");
+   const prev = document.querySelector(".slide-btn.prev");
+   const next = document.querySelector(".slide-btn.next");
+
+   let index = 0;
+
+   const updateSlider = () => {
+       const cardWidth = document.querySelector(".testimonial-card").offsetWidth + 20;
+       track.style.transform = `translateX(-${index * cardWidth}px)`;
+   };
+
+   next.addEventListener("click", () => {
+       const cards = document.querySelectorAll(".testimonial-card").length;
+       index = (index + 1) % cards;
+       updateSlider();
+   });
+
+   prev.addEventListener("click", () => {
+       const cards = document.querySelectorAll(".testimonial-card").length;
+       index = (index - 1 + cards) % cards;
+       updateSlider();
+   });
+
+   window.addEventListener("resize", updateSlider);
+
+  
+    </script>
+</body>
+</html>
